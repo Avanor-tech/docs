@@ -549,7 +549,7 @@ paths:
                   shop_id: 202203
                   shop_order_id: 389d4f2c-46b9-4164-bcc4-fbd51e00d445
                   amount: '105.45'
-                  currency: 840
+                  currency: 643
                   payway: sbp_rub
                   account: '79102471377'
                   description: Description of example invoice
